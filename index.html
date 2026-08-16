@@ -48,8 +48,8 @@
   --accent-ink: #FFFFFF;
   --accent-soft: rgba(140,63,42,0.10);
   --shadow: 0 30px 60px -30px rgba(23,24,26,0.35);
-  --font-display: "New York", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
-  --font-body: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-display: Futura, "Futura PT", "Century Gothic", Verdana, sans-serif;
+  --font-body: Verdana, "Century Gothic", Futura, Geneva, sans-serif;
   --font-mono: "SF Mono", "IBM Plex Mono", ui-monospace, Menlo, Consolas, "Courier New", monospace;
   --maxw: 1360px;
   --edge: clamp(20px, 5vw, 72px);
@@ -122,7 +122,7 @@ a{color:inherit;}
 
 .rule{border:none; border-top:1px solid var(--line); margin:0;}
 
-h1,h2,h3,h4{font-family:var(--font-display); font-weight:600; margin:0; text-wrap:balance;}
+h1,h2,h3,h4{font-family:var(--font-display); font-weight:700; margin:0; text-wrap:balance;}
 
 .js .reveal{opacity:0; transform:translateY(28px); transition:opacity 0.9s cubic-bezier(.16,.8,.24,1), transform 0.9s cubic-bezier(.16,.8,.24,1);}
 .js .reveal.is-visible{opacity:1; transform:translateY(0);}
@@ -215,7 +215,7 @@ section{position:relative; padding:120px 0;}
 /* ---------- manifesto ---------- */
 .manifesto p{font-size:1.08rem; color:var(--ink-soft); max-width:62ch; margin:0 0 20px;}
 .manifesto p:last-child{margin-bottom:0;}
-.manifesto strong{color:var(--ink); font-weight:600;}
+.manifesto strong{color:var(--ink); font-weight:700;}
 
 /* ---------- about ---------- */
 .about-portrait{
@@ -230,7 +230,7 @@ section{position:relative; padding:120px 0;}
 .edu-item{padding:16px 0; border-top:1px solid var(--line);}
 .edu-item:last-child{padding-bottom:0;}
 .edu-item .yr{font-family:var(--font-mono); font-size:0.72rem; color:var(--accent); letter-spacing:0.06em;}
-.edu-item h5{font-family:var(--font-display); font-size:1.08rem; font-weight:600; margin:4px 0 4px;}
+.edu-item h5{font-family:var(--font-display); font-size:1.08rem; font-weight:700; margin:4px 0 4px;}
 .edu-item p{margin:0; color:var(--ink-soft); font-size:0.92rem;}
 
 /* ---------- experience timeline ---------- */
@@ -241,7 +241,7 @@ section{position:relative; padding:120px 0;}
 }
 @media (max-width:760px){.tl-row{grid-template-columns:1fr; gap:8px;}}
 .tl-date{font-family:var(--font-mono); font-size:0.78rem; color:var(--ink-faint); padding-top:4px;}
-.tl-role h4{font-family:var(--font-display); font-size:1.25rem; font-weight:600; margin:0 0 4px;}
+.tl-role h4{font-family:var(--font-display); font-size:1.25rem; font-weight:700; margin:0 0 4px;}
 .tl-role .org{font-family:var(--font-mono); font-size:0.75rem; color:var(--accent); letter-spacing:0.04em;}
 .tl-desc p{margin:0; color:var(--ink-soft); font-size:0.94rem; max-width:52ch;}
 .tl-row.volunteer .tl-date{color:var(--ink-faint);}
@@ -263,7 +263,7 @@ section{position:relative; padding:120px 0;}
 .proj-top{display:flex; justify-content:space-between; align-items:flex-start; gap:12px;}
 .proj-type{font-family:var(--font-mono); font-size:0.68rem; letter-spacing:0.1em; text-transform:uppercase; color:var(--ink-faint);}
 .proj-idx{font-family:var(--font-mono); font-size:0.68rem; color:var(--ink-faint);}
-.proj-name{font-family:var(--font-display); font-size:clamp(1.35rem,2.4vw,1.85rem); font-weight:600;}
+.proj-name{font-family:var(--font-display); font-size:clamp(1.35rem,2.4vw,1.85rem); font-weight:700;}
 .proj-loc{font-family:var(--font-mono); font-size:0.72rem; color:var(--ink-faint); margin-top:6px;}
 .proj-desc{color:var(--ink-soft); font-size:0.92rem; max-width:46ch;}
 .proj-tags{display:flex; flex-wrap:wrap; gap:8px; margin-top:auto;}
@@ -298,7 +298,7 @@ section{position:relative; padding:120px 0;}
 .proc-row{display:grid; grid-template-columns:80px 1fr 1.4fr; gap:24px; padding:26px 0; border-bottom:1px solid var(--line); align-items:baseline;}
 @media (max-width:760px){.proc-row{grid-template-columns:50px 1fr; }.proc-row .proc-desc{grid-column:1/-1; padding-left:74px;}}
 .proc-num{font-family:var(--font-mono); font-size:0.85rem; color:var(--accent);}
-.proc-title{font-family:var(--font-display); font-size:1.15rem; font-weight:600;}
+.proc-title{font-family:var(--font-display); font-size:1.15rem; font-weight:700;}
 .proc-desc p{margin:0; color:var(--ink-soft); font-size:0.9rem; max-width:56ch;}
 
 /* ---------- skills ---------- */
@@ -316,7 +316,7 @@ section{position:relative; padding:120px 0;}
 .chip{font-family:var(--font-mono); font-size:0.78rem; border:1px solid var(--line-strong); padding:7px 14px; color:var(--ink-soft);}
 .cert-list{display:flex; flex-direction:column; gap:0; margin-top:6px;}
 .cert-item{padding:16px 0; border-top:1px solid var(--line);}
-.cert-item h5{margin:0 0 3px; font-family:var(--font-display); font-size:1.02rem; font-weight:600;}
+.cert-item h5{margin:0 0 3px; font-family:var(--font-display); font-size:1.02rem; font-weight:700;}
 .cert-item p{margin:0; font-family:var(--font-mono); font-size:0.74rem; color:var(--ink-faint);}
 
 /* ---------- philosophy ---------- */
