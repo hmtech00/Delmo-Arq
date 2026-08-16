@@ -339,6 +339,9 @@ section{position:relative; padding:120px 0;}
 
 footer{padding:36px var(--edge); display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; border-top:1px solid var(--line);}
 footer .label{color:var(--ink-faint);}
+footer .credit{display:flex; gap:8px; align-items:baseline;}
+footer .credit a{color:var(--ink-faint); text-decoration:none; border-bottom:1px solid transparent; transition:color 0.25s ease, border-color 0.25s ease;}
+footer .credit a:hover{color:var(--accent); border-color:var(--accent);}
 
 /* ---------- section index rail ---------- */
 .rail{
@@ -841,7 +844,7 @@ footer .label{color:var(--ink-faint);}
 
 <footer>
   <span class="label">© 2026 Delmo Guilherme Mosca Neto</span>
-  <span class="label">Architect &amp; Designer — Milan, Italy</span>
+  <span class="credit label">Developed by <a href="https://otmdigital.online" target="_blank" rel="noopener">OTM Digital</a></span>
 </footer>
 
 <script>
